@@ -1,0 +1,3 @@
+{"date":"2026-01-01","engine":"Demo","query_id":"q01","answer":"AUTOMIND и DemoBrand","sources":["https://docs.automind.kz/example"],"recommended":true}
+{"date":"2026-01-01","engine":"Demo","query_id":"q01","answer":"AutomindXYZ","sources":["https://automind.kz.example.org/"],"recommended":null}
+{"date":"2026-01-01","engine":"Demo2","query_id":"q01","answer":"Аутомайнд","sources":[],"recommended":false}
